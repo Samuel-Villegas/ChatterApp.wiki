@@ -10,5 +10,3 @@ Chatter is a simple chat application created by Samuel D. Villegas for a coding 
 When you're done chatting, you can exit the chat channel by selecting the 'X' in the upper-right corner. Chatter does not permanently store your messages or username. Chat messages are stored locally and both your username and chat messages will be deleted when you log out.
 
 ***
-
-As of yet, none of the functionality has been implemented.
